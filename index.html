@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuestra Historia</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+  <source src="audio/musica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-btn">💝</button>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#contador">Tiempo</a>
+  <a href="#gustos">Nosotros</a>
+  <a href="#fotos">Fotos</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio" class="section fondo-girasoles reveal">
+  <div class="overlay"></div>
+  <div class="contenido card">
+    <h1 class="hero-title">Nuestra Historia 🤍</h1>
+    <p class="hero-sub">Hecho para nosotros, nuestros momentos, nuestra historia.</p>
+  </div>
+</section>
+
+<!-- CONTADOR -->
+<section id="contador" class="section fondo-girasoles reveal">
+  <div class="overlay"></div>
+  <div class="contenido card">
+    <h2>Tiempo juntos ⏳</h2>
+    <p id="time-counter">Cargando...</p>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="gustos" class="section fondo-girasoles reveal">
+  <div class="overlay"></div>
+
+  <div class="gustos-container">
+
+    <div class="card gustos-card fondo-tulipanes">
+      <div class="overlay-card"></div>
+      <div class="card-inner">
+        <h2>Sobre mí 🖤</h2>
+        <ul>
+          <li><strong>Gustos:</strong> Videojuegos, salir contigo, hacer ejercicio, jugar voleyball</li>
+          <li><strong>Música favorita:</strong> Aquí pones tu artista</li>
+          <li><strong>Comida favorita:</strong> Carne asada, pizza, hotcakes, </li>
+          <li><strong>Algo que amo de ti:</strong> Tu sonrisa, tu pelo, tus ojos, tu forma de ser</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card gustos-card fondo-gerberas">
+      <div class="overlay-card"></div>
+      <div class="card-inner">
+        <h2>Sobre ti 🤎</h2>
+        <ul>
+          <li><strong>Gustos:</strong> Series, paseos</li>
+          <li><strong>Música favorita:</strong> Su artista favorito</li>
+          <li><strong>Comida favorita:</strong> Su comida favorita</li>
+          <li><strong>Algo que amo de ella:</strong> Su forma de ser</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOTOS -->
+<section id="fotos" class="section fondo-girasoles reveal">
+  <div class="overlay"></div>
+  <div class="contenido card">
+    <h2>Nuestros momentos 📸</h2>
+
+    <div class="gallery">
+
+      <div class="gallery-item">
+        <img src="fotos/foto1.jpg" class="gallery-img">
+        <div class="photo-info">
+          <p>El día que todo comenzó 🤍</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="fotos/foto2.jpg" class="gallery-img">
+        <div class="photo-info">
+          <p>Risas que no olvidamos ✨</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="fotos/foto3.jpg" class="gallery-img">
+        <div class="photo-info">
+          <p>Momentos simples pero perfectos 💕</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
